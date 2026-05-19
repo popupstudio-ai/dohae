@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/check-bugfix-issue-doc.sh"
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/update-skill-agent-list.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

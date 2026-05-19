@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Google API credentials
+credentials/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Media files
+media/
+
+# Static files (collected)
+staticfiles/
+
+# Debug and sample files
+imgs_for_debugging/
+sample_docs/
+debugging_external_source/
+
+# Logs
+django_server.log
+
+# Test files
+test/
+
+# Playwright MCP runtime
+.playwright-mcp/
+
+# OS files
+.DS_Store
+nohup.out
+.memory
+test_data/

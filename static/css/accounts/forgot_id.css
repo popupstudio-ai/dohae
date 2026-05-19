@@ -1,0 +1,122 @@
+/* ============================================
+   Forgot ID Page — forgot_id.css
+   ============================================ */
+
+.forgot-container {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
+    padding: 48px 24px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.form-section {
+    margin-bottom: 24px;
+}
+
+/* Override form-group inputs */
+.form-group input[type="email"],
+.form-group input[type="text"] {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    font-size: 0.875rem;
+    border: 1px solid hsl(var(--input));
+    border-radius: var(--radius);
+    outline: none;
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.form-group input[type="email"]:focus,
+.form-group input[type="text"]:focus {
+    border-color: hsl(var(--ring));
+    box-shadow: 0 0 0 2px hsl(var(--ring) / 0.2);
+}
+
+.form-group input[type="email"]::placeholder,
+.form-group input[type="text"]::placeholder {
+    color: hsl(var(--muted-foreground));
+}
+
+/* Input + Button 가로 배치 */
+.input-with-btn {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.input-with-btn input {
+    flex: 1;
+    min-width: 0;
+}
+
+.input-with-btn .btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    height: 40px;
+    padding: 0 14px;
+    font-size: 0.813rem;
+}
+
+/* 타이머 */
+.timer {
+    font-size: 0.813rem;
+    color: hsl(var(--destructive));
+    font-weight: 500;
+    margin-left: 8px;
+}
+
+/* 결과 카드 */
+.result-card {
+    text-align: center;
+    padding: 40px 24px;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    background: hsl(var(--background));
+}
+
+.result-icon {
+    margin-bottom: 16px;
+}
+
+.result-label {
+    font-size: 0.875rem;
+    color: hsl(var(--muted-foreground));
+    margin: 0;
+}
+
+.result-value {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    margin: 12px 0;
+    word-break: break-all;
+}
+
+.result-login-btn {
+    margin-top: 24px;
+    display: inline-flex;
+    text-decoration: none;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+    .forgot-container {
+        padding: 24px 16px;
+    }
+
+    .input-with-btn {
+        flex-direction: column;
+    }
+
+    .input-with-btn .btn {
+        width: 100%;
+    }
+}

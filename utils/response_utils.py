@@ -1,0 +1,1 @@
+request_success_dict = {"code":"0", "message": "OK"}
